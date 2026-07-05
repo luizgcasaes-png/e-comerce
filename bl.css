@@ -1,0 +1,226 @@
+*{margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;}
+.la{
+    margin-left: 100px;
+    height: 80px;
+    width: 80px;
+    margin-top: 5px;}
+
+
+#escritacab{
+    font-family: "Inter", sans-serif;
+    justify-content: center;
+    margin-left: 655px;
+    margin-top: 30px;}
+
+.topo{
+
+    display: flex;
+    flex-direction: row;
+}
+.insta{
+
+margin-left: 700px;    
+}
+
+
+
+
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+
+}
+
+body{
+
+    background:white;
+
+}
+
+
+.produto{
+
+    width:95%;
+    margin:50px auto;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:90px;
+
+}
+
+.produto-img img{
+
+    width:520px;
+
+    border-radius:30px;
+
+}
+
+.produto-info{
+
+    width:430px;
+
+}
+
+.produto-info h1{
+
+    font-size:58px;
+
+    margin-bottom:60px;
+
+}
+
+.produto-info p{
+
+    font-size:32px;
+
+    line-height:1.3;
+
+    margin-bottom:80px;
+
+}
+
+.compra{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:70px;
+
+}
+
+.compra h2{
+
+    font-size:30px;
+
+    font-weight:bold;
+
+}
+
+.compra a{
+
+    background:#A97600;
+
+    color:white;
+
+    text-decoration:none;
+
+    padding:18px 55px;
+
+    font-size:26px;
+
+    transition:.3s;
+
+}
+
+.compra a:hover{
+
+    background:#8b6500;
+
+}
+
+
+
+
+
+footer{
+
+    margin-top:80px;
+
+    background:#714112;
+
+    color:white;
+
+    padding:60px 80px 25px;
+
+}
+
+.footer-container{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:flex-start;
+
+}
+
+.logo-footer img{
+
+    width:170px;
+
+    position:relative;
+
+    left:90px;
+
+}
+
+.menu-footer{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:90px;
+
+    position:relative;
+
+    left:-200px;
+
+    top:50px;
+
+}
+
+.menu-footer h3{
+
+    color:#F4E100;
+
+    font-size:48px;
+
+}
+
+.menu-footer a{
+
+    color:white;
+
+    font-size:28px;
+
+    text-decoration:underline;
+
+}
+
+.redes{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:25px;
+
+    margin-top:70px;
+
+}
+
+.redes h4{
+
+    font-size:28px;
+
+}
+
+.redes img{
+
+    width:70px;
+
+}
